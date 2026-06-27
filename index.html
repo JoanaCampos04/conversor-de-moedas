@@ -12,15 +12,15 @@
     <p class="descricao">Converta seus valores de Reais para Dólares de forma simples, rápida e em tempo real.</p>
     <div class="container">
         <h2>Escolha a moeda que deseja converter</h2>
-        <input type="radio" name="moeda" id="escolhaDolar" value="moedaDolar">
-        <label for="escolhaDolar">Dólar</label>
-        <input type="radio" name="moeda" id="escolhaReal" value="moedaReal">
-        <label for="escolhaReal">Real</label>
+        <input type="radio" name="moeda" id="escolhaDolar" value="moedaDolar" class="btn-check">
+        <label for="escolhaDolar" class="btn btn-outline-danger">Dólar</label>
+        <input type="radio" name="moeda" id="escolhaReal" value="moedaReal" class="btn-check">
+        <label for="escolhaReal" class="btn btn-outline-danger">Real</label>
         <div class="formulario">
             <h2>Insira o valor em <span class="moeda"> Reais</span>:</h2>
-            <input type="number" class="valor" id="moedaConverter" placeholder="$ 0,00">
+            <input type="number" class="valor form-control" id="moedaConverter" placeholder="$ 0,00">
             <h2>Valor em <span class="moedaConvertida"> Dólares</span>:</h2>
-            <p><span id="simboloMoeda">US$</span><span id="valorConvertido">0,00</span></p>
+            <div class="resultadoContainer"><span id="simboloMoeda">US$</span><span id="valorConvertido">0,00</span></div>
             <input type="button" class="botao" value="converter" id="botaoEnviar">
         </div>
 
