@@ -1,0 +1,116 @@
+body {
+    background-color: #f6989f;
+    font-family: 'Arial', sans-serif;
+    padding: 40px;
+}
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 800;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.2);
+}
+
+p.descricao {
+    color: #fff0f1;
+    text-align: center;
+   margin-bottom: 30px;
+   font-size: 1.2rem;
+   max-width: 500px;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+div.container{
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    margin-right: 10px;  
+    margin-bottom: 15px;
+    border-radius: 20px !important; 
+    font-weight: bold;              
+    padding: 8px 20px !important;   
+}
+
+h2{
+    color: #f6989f;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+input.botao {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #f6989f;
+    border: none;
+    color: #ffffff;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 10px rgba(246, 152, 159, 0.3);
+    transition: all 0.3s ease;
+}
+
+input.botao:hover {
+    background-color: #ff747d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(246, 152, 159, 0.4);
+}
+
+.resultadoContainer {
+    background-color: #fff0f1; 
+    border-radius: 15px;      
+    padding: 20px;            
+    text-align: center;        
+    margin-top: 20px;          
+    margin-bottom: 20px;
+}
+
+
+.resultadoContainer span {
+    font-size: 2.2rem;         
+    font-weight: 800;         
+    color: #f47b83;           
+}
+
+
+#simboloMoeda {
+    margin-right: 8px;
+}
+
+
+
+@media (max-width: 576px) {
+    body {
+        padding: 15px; 
+    }
+
+    div.container {
+        max-width: 100%; 
+        padding: 15px;  
+    }
+
+    h1 {
+        font-size: 1.8rem; 
+    }
+
+    h2 {
+        font-size: 1.3rem; 
+    }
+    
+    
+    input.botao {
+        width: 100%;
+        padding: 12px;
+    }
+}
