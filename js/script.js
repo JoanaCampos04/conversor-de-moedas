@@ -26,10 +26,14 @@ dolar.addEventListener('change', () => {
     moeda.innerText = 'Dólares';
     moedaConvertida.innerText = 'Reais';
     simboloMoeda.innerText = 'R$';
+    resultado.innerText = '0,00';
+    inputValor.value = '';
 });
 
 real.addEventListener('change', () => {
     moeda.innerText = 'Reais';
     moedaConvertida.innerText = 'Dólares';
     simboloMoeda.innerText = 'US$';
+    resultado.innerText = '0,00';
+    inputValor.value = '';
 });
